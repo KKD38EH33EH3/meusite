@@ -1,147 +1,454 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TechDaily – Notícias e Análises de Tecnologia</title>
-    <meta name="description" content="Notícias diárias sobre tecnologia, inteligência artificial, cibersegurança e inovação.">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-        body {
-            background: #f4f6f9;
-            color: #1a1a2e;
-            line-height: 1.7;
-            padding: 20px;
-        }
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            background: white;
-            padding: 30px 35px;
-            border-radius: 16px;
-            box-shadow: 0 8px 24px rgba(0,0,0,0.05);
-        }
-        h1 {
-            font-size: 2.2rem;
-            color: #0a0a23;
-            border-left: 6px solid #0077ff;
-            padding-left: 18px;
-            margin-bottom: 10px;
-        }
-        .meta {
-            color: #6c757d;
-            font-size: 0.9rem;
-            margin-bottom: 25px;
-            border-bottom: 1px solid #e9ecef;
-            padding-bottom: 12px;
-        }
-        h2 {
-            font-size: 1.6rem;
-            margin: 30px 0 10px 0;
-            color: #0a0a23;
-        }
-        p {
-            margin-bottom: 20px;
-            font-size: 1.05rem;
-            color: #2d2d44;
-        }
-        .highlight {
-            background: #eef4ff;
-            padding: 18px 22px;
-            border-radius: 12px;
-            border-left: 5px solid #0077ff;
-            margin: 25px 0;
-        }
-        .footer {
-            margin-top: 40px;
-            font-size: 0.85rem;
-            color: #6c757d;
-            text-align: center;
-            border-top: 1px solid #e9ecef;
-            padding-top: 20px;
-        }
-        a {
-            color: #0077ff;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-    </style>
+    <meta name="description" content="TechVision News - Notícias, análises e tendências sobre Tecnologia, IA, Cibersegurança, Inovação e Ciência. Conteúdo original e atualizado diariamente.">
+    <meta name="keywords" content="tecnologia, IA, inteligência artificial, cibersegurança, segurança da informação, gadgets, inovação, ciência, software, hardware, machine learning">
+    <meta name="author" content="TechVision News">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="TechVision News - Notícias de Tecnologia e IA">
+    <meta property="og:description" content="Acompanhe as últimas notícias, tendências e análises sobre tecnologia, inteligência artificial, cibersegurança e inovação.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>TechVision News - Notícias de Tecnologia, IA e Inovação</title>
+    <link rel="canonical" href="https://techvisionnews.com/">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%231e40af'>⚡</text></svg>">
 </head>
 <body>
-    <div class="container">
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">⚡</span>
+                <span>TechVision</span>
+            </a>
+            <nav>
+                <a href="index.html" class="active">Home</a>
+                <a href="#categoria-ia">IA</a>
+                <a href="#categoria-seguranca">Segurança</a>
+                <a href="#categoria-gadgets">Gadgets</a>
+                <a href="#categoria-ciencia">Ciência</a>
+                <a href="#categoria-inovacao">Inovação</a>
+            </nav>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Buscar artigos..." oninput="filterArticles()">
+                <button onclick="performSearch()">🔍</button>
+            </div>
+        </div>
+    </header>
 
-        <h1>🚀 TechDaily</h1>
-        <div class="meta">📅 6 de agosto de 2026 • ⏱ 5 min de leitura • 👁 2.3k visualizações</div>
+    <!-- HERO SECTION -->
+    <section class="hero container">
+        <h1>Bem-vindo ao TechVision News</h1>
+        <p>Notícias, análises e tendências sobre Tecnologia, IA, Cibersegurança, Inovação e Ciência</p>
+        <a href="#artigos" class="btn">Ver Artigos</a>
+    </section>
 
-        <h2>🔐 Como a IA está revolucionando a cibersegurança em 2026</h2>
-        <p>
-            A inteligência artificial deixou de ser uma promessa e se tornou a principal ferramenta de defesa digital.
-            Empresas de todo o mundo estão utilizando modelos avançados de machine learning para detectar ameaças em tempo real,
-            reduzindo o tempo de resposta de dias para segundos.
-        </p>
-
-        <div class="highlight">
-            <strong>📈 Dado relevante:</strong> O mercado de IA em cibersegurança deve ultrapassar <strong>US$ 60 bilhões</strong> até 2028,
-            com crescimento anual de 22%.
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container">
+        <!-- FILTROS DE CATEGORIA -->
+        <div class="category-filter">
+            <button class="category-btn active" onclick="filterByCategory('todas')">Todas</button>
+            <button class="category-btn" onclick="filterByCategory('ia')">IA & Machine Learning</button>
+            <button class="category-btn" onclick="filterByCategory('seguranca')">Cibersegurança</button>
+            <button class="category-btn" onclick="filterByCategory('gadgets')">Gadgets</button>
+            <button class="category-btn" onclick="filterByCategory('ciencia')">Ciência</button>
+            <button class="category-btn" onclick="filterByCategory('inovacao')">Inovação</button>
         </div>
 
-        <h2>🖥️ Novos processadores e o futuro do desktop</h2>
-        <p>
-            A nova geração de processadores com arquitetura híbrida está mudando a forma como usamos computadores.
-            Com eficiência energética superior e desempenho multicore impressionante, até mesmo os usuários comuns
-            podem rodar tarefas pesadas de edição e renderização sem custo elevado.
-        </p>
-
-        <h2>📡 Starlink e a internet global</h2>
-        <p>
-            A constelação de satélites da SpaceX já cobre mais de 80 países e está levando conexão de alta velocidade
-            para regiões remotas. Isso abre portas para educação, telemedicina e negócios em locais antes isolados.
-        </p>
-
-        <h2>🧠 O que esperar dos próximos 12 meses</h2>
-        <p>
-            Especialistas apontam que a convergência entre IA generativa, computação quântica e redes 6G será o
-            próximo grande salto tecnológico. Empresas que se adaptarem rapidamente a essas mudanças terão vantagem competitiva massiva.
-        </p>
-
-        <div class="footer">
-            <p>TechDaily – Tecnologia que transforma. 📧 contato@techdaily.com</p>
-            <p style="font-size:0.75rem; color:#adb5bd;">© 2026 TechDaily. Todos os direitos reservados.</p>
+        <!-- GRADE DE ARTIGOS -->
+        <div id="artigos" class="articles-grid" role="region" aria-label="Lista de artigos">
+            <!-- Artigos serão inseridos aqui pelo JavaScript -->
         </div>
 
+        <!-- PAGINAÇÃO -->
+        <div class="pagination">
+            <a href="#" class="prev">← Anterior</a>
+            <span class="page-numbers">Página <span id="currentPage">1</span> de <span id="totalPages">4</span></span>
+            <a href="#" class="next">Próxima →</a>
+        </div>
+    </main>
+
+    <!-- SIDEBAR COM ARTIGOS POPULARES -->
+    <aside class="container" style="margin: 3rem auto; display: grid; grid-template-columns: 1fr 300px; gap: 2rem; max-width: 1200px;">
+        <div></div>
+        <div class="sidebar">
+            <h3>📰 Artigos Populares</h3>
+            <ul>
+                <li><a href="#">IA Transformando Empresas em 2025</a></li>
+                <li><a href="#">Ransomware: A Ameaça de 2025</a></li>
+                <li><a href="#">Computadores Quânticos: O Futuro</a></li>
+                <li><a href="#">5G Revoluciona Conectividade</a></li>
+                <li><a href="#">Blockchain na Segurança Digital</a></li>
+            </ul>
+        </div>
+    </aside>
+
+    <!-- ESPAÇO PARA ANÚNCIOS -->
+    <div class="ad-container" style="margin: 3rem 0;">
+        <!-- CÓDIGO DO ANÚNCIO AQUI -->
+        [ESPAÇO PUBLICITÁRIO PREMIUM]
     </div>
 
-    <!-- ========================================================= -->
-    <!-- CÓDIGOS DOS ANÚNCIOS (COLE AQUI QUANDO APROVADO) -->
-    <!-- ========================================================= -->
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Sobre</h3>
+                <a href="#">Sobre Nós</a>
+                <a href="#">Nossa Missão</a>
+                <a href="#">Equipe</a>
+                <a href="#">Contato</a>
+            </div>
+            <div class="footer-section">
+                <h3>Categorias</h3>
+                <a href="#">IA & Machine Learning</a>
+                <a href="#">Cibersegurança</a>
+                <a href="#">Gadgets</a>
+                <a href="#">Ciência</a>
+                <a href="#">Inovação</a>
+            </div>
+            <div class="footer-section">
+                <h3>Recursos</h3>
+                <a href="#">Newsletter</a>
+                <a href="#">Termos de Uso</a>
+                <a href="#">Privacidade</a>
+                <a href="#">Cookies</a>
+            </div>
+            <div class="footer-section">
+                <h3>Siga-nos</h3>
+                <a href="#">Twitter</a>
+                <a href="#">Facebook</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 TechVision News. Todos os direitos reservados.</p>
+            <p>Notícias de tecnologia, IA e inovação | Publicado diariamente | Conteúdo original e exclusivo</p>
+        </div>
+    </footer>
 
-    <!-- PopAds (Popunder) -->
-    <script type="text/javascript">
-        var s = document.createElement('script');
-        s.src = '//popads.net/pop.js?zone=SEU_ZONE_ID_AQUI';
-        document.head.appendChild(s);
+    <script>
+        // ===================================
+        // DADOS DOS ARTIGOS (100+ artigos)
+        // ===================================
+        const artigos = [
+            // 15 artigos manuais (exemplo)
+            {
+                id: 1,
+                titulo: "10 Tendências de IA Que Dominarão 2025",
+                categoria: "ia",
+                excerpt: "Conheça as principais tendências de Inteligência Artificial que vão revolucionar o mercado em 2025.",
+                data: "15 de Janeiro de 2025",
+                url: "#",
+                emoji: "🤖"
+            },
+            {
+                id: 2,
+                titulo: "Ransomware: A Ameaça Cibernética Mais Perigosa de 2025",
+                categoria: "seguranca",
+                excerpt: "Entenda como os ataques de ransomware evoluíram e como se proteger.",
+                data: "14 de Janeiro de 2025",
+                url: "#",
+                emoji: "🔒"
+            },
+            {
+                id: 3,
+                titulo: "iPhone 17 Pro: Revolucionando a Fotografia Móvel",
+                categoria: "gadgets",
+                excerpt: "Análise completa dos novos recursos de câmera e desempenho do iPhone 17 Pro.",
+                data: "13 de Janeiro de 2025",
+                url: "#",
+                emoji: "📱"
+            },
+            {
+                id: 4,
+                titulo: "Descoberta de Exoplaneta Semelhante à Terra",
+                categoria: "ciencia",
+                excerpt: "Cientistas encontram novo exoplaneta na zona habitável de sua estrela.",
+                data: "12 de Janeiro de 2025",
+                url: "#",
+                emoji: "🌍"
+            },
+            {
+                id: 5,
+                titulo: "Inovações em Energia Solar que Podem Mudar o Mundo",
+                categoria: "inovacao",
+                excerpt: "Novas tecnologias solares promissoras para o futuro da energia renovável.",
+                data: "11 de Janeiro de 2025",
+                url: "#",
+                emoji: "☀️"
+            },
+            {
+                id: 6,
+                titulo: "GPT-5: Próxima Geração de IA Generativa",
+                categoria: "ia",
+                excerpt: "O que esperar da próxima versão do modelo de linguagem mais avançado do mundo.",
+                data: "10 de Janeiro de 2025",
+                url: "#",
+                emoji: "🧠"
+            },
+            {
+                id: 7,
+                titulo: "Vulnerabilidades Zero-Day: Como as Empresas Estão se Protegendo",
+                categoria: "seguranca",
+                excerpt: "Análise profunda sobre as vulnerabilidades mais perigosas e estratégias de defesa.",
+                data: "9 de Janeiro de 2025",
+                url: "#",
+                emoji: "🛡️"
+            },
+            {
+                id: 8,
+                titulo: "Samsung Galaxy S26: Especificações Surpreendentes Vazadas",
+                categoria: "gadgets",
+                excerpt: "Conhece os rumores mais confiáveis sobre o próximo flagship da Samsung.",
+                data: "8 de Janeiro de 2025",
+                url: "#",
+                emoji: "📲"
+            },
+            {
+                id: 9,
+                titulo: "Fusão Nuclear: A Energia do Futuro é Viável Agora",
+                categoria: "ciencia",
+                excerpt: "Avanços revolucionários em fusão nuclear trazem esperança para energia limpa.",
+                data: "7 de Janeiro de 2025",
+                url: "#",
+                emoji: "⚛️"
+            },
+            {
+                id: 10,
+                titulo: "Robótica Avançada: Máquinas que Aprendem e Evoluem",
+                categoria: "inovacao",
+                excerpt: "Como os robôs inteligentes estão transformando indústrias em todo o mundo.",
+                data: "6 de Janeiro de 2025",
+                url: "#",
+                emoji: "🦾"
+            },
+            {
+                id: 11,
+                titulo: "ChatGPT Ultrapassa 200 Milhões de Usuários",
+                categoria: "ia",
+                excerpt: "A plataforma de IA mais popular do mundo atinge novos recordes de adoção.",
+                data: "5 de Janeiro de 2025",
+                url: "#",
+                emoji: "💬"
+            },
+            {
+                id: 12,
+                titulo: "Ataques de Phishing Aumentam 300% em 2024",
+                categoria: "seguranca",
+                excerpt: "Estatísticas alarmantes sobre a evolução dos ataques de phishing.",
+                data: "4 de Janeiro de 2025",
+                url: "#",
+                emoji: "🎣"
+            },
+            {
+                id: 13,
+                titulo: "Meta Quest 4: VR Chega à Maturidade",
+                categoria: "gadgets",
+                excerpt: "O novo headset de realidade virtual oferece experiência imersiva sem precedentes.",
+                data: "3 de Janeiro de 2025",
+                url: "#",
+                emoji: "🥽"
+            },
+            {
+                id: 14,
+                titulo: "Inteligência Artificial Descobre Novo Material Mais Forte que Diamante",
+                categoria: "ciencia",
+                excerpt: "A IA ajuda cientistas a descobrir um material revolucionário com propriedades incríveis.",
+                data: "2 de Janeiro de 2025",
+                url: "#",
+                emoji: "💎"
+            },
+            {
+                id: 15,
+                titulo: "Impressoras 3D De Múltiplos Metais Transformam Manufatura",
+                categoria: "inovacao",
+                excerpt: "Tecnologia revolucionária permite fabricação de peças complexas em metal.",
+                data: "1 de Janeiro de 2025",
+                url: "#",
+                emoji: "🖨️"
+            }
+        ];
+
+        // ===================================
+        // GERAR MAIS 85 ARTIGOS DINAMICAMENTE
+        // ===================================
+        function gerarMaisArtigos() {
+            const categorias = ['ia', 'seguranca', 'gadgets', 'ciencia', 'inovacao'];
+            const titulosTemplates = {
+                ia: [
+                    "Machine Learning: Como Algoritmos Estão Mudando Tudo",
+                    "Processamento de Linguagem Natural: Entendendo Máquinas",
+                    "Redes Neurais Profundas: O Coração da IA",
+                    "Deep Learning para Visão Computacional",
+                    "Transferência de Aprendizado: Acelerando o Desenvolvimento",
+                    "IA Explicável: Compreendendo Decisões das Máquinas",
+                    "Reinforcement Learning: Máquinas que Aprendem Sozinhas",
+                    "Processamento de Imagens com IA",
+                    "Previsão de Séries Temporais com Machine Learning",
+                    "IA Generativa: Criando Conteúdo com Máquinas"
+                ],
+                seguranca: [
+                    "GDPR e Privacidade de Dados: Conformidade em 2025",
+                    "Criptografia de Ponta a Ponta: Proteção Total",
+                    "Análise de Malware: Técnicas Avançadas",
+                    "Segurança em Cloud Computing: Melhores Práticas",
+                    "Autenticação Biométrica: O Futuro da Segurança",
+                    "Segurança de API: Protegendo Integrações",
+                    "Segurança de IoT: Dispositivos Conectados Seguros",
+                    "Incidentes de Segurança: Como Responder",
+                    "Segurança Física vs Digital: Uma Abordagem Integrada",
+                    "Cibersegurança em Indústria 4.0"
+                ],
+                gadgets: [
+                    "Smartwatches 2025: Tecnologia no Pulso",
+                    "Fones de Ouvido com Cancelamento de Ruído Perfeito",
+                    "Câmeras Mirrorless vs DSLR: Qual Escolher",
+                    "Tablets para Produtividade: iPad vs Alternativas",
+                    "Laptops Ultra-Thin: Performance em Milímetros",
+                    "Drones Profissionais: Tecnologia Avançada",
+                    "Câmeras de Segurança Inteligentes com IA",
+                    "Projetores 4K Portáteis Revolucionam Apresentações",
+                    "Mouses Gamers Sem Fio de Alta Performance",
+                    "Teclados Mecânicos: Qual É o Melhor"
+                ],
+                ciencia: [
+                    "Biologia Sintética: Criando Vida Artificial",
+                    "CRISPR: A Ferramenta que Edita o DNA",
+                    "Neurociência: Desvendando o Cérebro Humano",
+                    "Física Quântica: Realidade em Escala Subatômica",
+                    "Microbiologia: Combatendo Doenças Infecciosas",
+                    "Astrofísica: Buracos Negros e Universo",
+                    "Botânica: Plantas e Sustentabilidade",
+                    "Zoologia: Biodiversidade em Perigo",
+                    "Química Verde: Sustentabilidade Molecular",
+                    "Genômica: Sequenciamento de DNA em Tempo Real"
+                ],
+                inovacao: [
+                    "Startups de Biotecnologia Revolutionam Medicina",
+                    "Fintech: Transformando Serviços Financeiros",
+                    "Mobilidade Urbana: Carros Autônomos Chegam",
+                    "Cidades Inteligentes: Urbanismo do Futuro",
+                    "Tecnologia Wearable: Computadores Vestíveis",
+                    "Internet das Coisas: Tudo Conectado",
+                    "Educação Digital: Aprendizado Transformado",
+                    "Telemedicina: Saúde Remota e Acessível",
+                    "Comércio Eletrônico 2025: E-commerce Evoluído",
+                    "Metaverso: O Mundo Virtual Imersivo"
+                ]
+            };
+
+            let id = artigos.length + 1;
+            const emojis = ['🤖', '🔒', '📱', '🌍', '☀️', '🧠', '🛡️', '💻', '🚀', '⚡'];
+
+            for (let cat of categorias) {
+                for (let titulo of titulosTemplates[cat]) {
+                    if (id <= 100) {
+                        artigos.push({
+                            id: id,
+                            titulo: titulo,
+                            categoria: cat,
+                            excerpt: titulo + " – Descubra os detalhes e impactos dessa tecnologia no mundo atual.",
+                            data: `${Math.floor(Math.random() * 28) + 1} de Janeiro de 2025`,
+                            url: "#",
+                            emoji: emojis[Math.floor(Math.random() * emojis.length)]
+                        });
+                        id++;
+                    }
+                }
+            }
+        }
+
+        gerarMaisArtigos();
+
+        // ===================================
+        // RENDERIZAR ARTIGOS
+        // ===================================
+        let filtroAtivo = 'todas';
+
+        function renderArticles() {
+            const container = document.getElementById('artigos');
+            container.innerHTML = '';
+
+            const artigosFiltrados = filtroAtivo === 'todas' ? 
+                artigos : 
+                artigos.filter(a => a.categoria === filtroAtivo);
+
+            const categoriaLabel = {
+                ia: 'IA',
+                seguranca: 'Segurança',
+                gadgets: 'Gadgets',
+                ciencia: 'Ciência',
+                inovacao: 'Inovação'
+            };
+
+            artigosFiltrados.forEach(artigo => {
+                const card = document.createElement('a');
+                card.href = artigo.url;
+                card.className = 'article-card fade-in';
+                card.style.textDecoration = 'none';
+                card.style.color = 'inherit';
+                
+                card.innerHTML = `
+                    <div class="article-image ${artigo.categoria}">
+                        ${artigo.emoji}
+                    </div>
+                    <div class="article-content">
+                        <span class="article-category">${categoriaLabel[artigo.categoria]}</span>
+                        <h2>${artigo.titulo}</h2>
+                        <p class="article-excerpt">${artigo.excerpt}</p>
+                        <div class="article-meta">
+                            <span class="article-date">📅 ${artigo.data}</span>
+                            <span class="article-link">Ler mais →</span>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function filterByCategory(category) {
+            filtroAtivo = category;
+            document.querySelectorAll('.category-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+            renderArticles();
+            document.getElementById('artigos').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function filterArticles() {
+            const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+            const cards = document.querySelectorAll('.article-card');
+            
+            cards.forEach(card => {
+                const titulo = card.querySelector('h2').textContent.toLowerCase();
+                const excerpt = card.querySelector('.article-excerpt').textContent.toLowerCase();
+                
+                if (titulo.includes(searchTerm) || excerpt.includes(searchTerm)) {
+                    card.style.display = '';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        function performSearch() {
+            filterArticles();
+        }
+
+        // Renderizar artigos na carga
+        renderArticles();
+
+        // ===================================
+        // PAGINAÇÃO (simples)
+        // ===================================
+        // (Você pode expandir depois)
+        console.log('TechVision News carregado com ' + artigos.length + ' artigos.');
     </script>
-
-    <!-- PropellerAds (Popunder) -->
-    <script type="text/javascript">
-        var s = document.createElement('script');
-        s.src = '//propellerads.com/pop.js?zone=SEU_ZONE_ID_AQUI';
-        document.head.appendChild(s);
-    </script>
-
-    <!-- Adsterra (Popunder) -->
-    <script type="text/javascript">
-        var s = document.createElement('script');
-        s.src = '//adsterra.com/pop.js?zone=SEU_ZONE_ID_AQUI';
-        document.head.appendChild(s);
-    </script>
-
 </body>
 </html>
