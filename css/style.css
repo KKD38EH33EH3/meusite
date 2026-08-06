@@ -351,6 +351,149 @@ nav a.active {
   color: var(--accent-color);
 }
 
+/* ===== PÁGINA DE ARTIGO INDIVIDUAL ===== */
+.article-page {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem 1rem;
+  margin: 2rem 0;
+  box-shadow: var(--shadow);
+}
+
+.article-header {
+  margin-bottom: 2rem;
+  border-bottom: 3px solid var(--primary-color);
+  padding-bottom: 1.5rem;
+}
+
+.article-title {
+  font-size: 2.5rem;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.article-info {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  font-size: 0.95rem;
+  color: var(--text-light);
+}
+
+.article-info span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.article-body {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--text-dark);
+  margin-bottom: 2rem;
+}
+
+.article-body h2 {
+  font-size: 1.8rem;
+  color: var(--primary-color);
+  margin: 2rem 0 1rem 0;
+  border-left: 4px solid var(--accent-color);
+  padding-left: 1rem;
+}
+
+.article-body h3 {
+  font-size: 1.3rem;
+  color: var(--text-dark);
+  margin: 1.5rem 0 1rem 0;
+}
+
+.article-body p {
+  margin-bottom: 1.2rem;
+  text-align: justify;
+}
+
+.article-body ul,
+.article-body ol {
+  margin-left: 2rem;
+  margin-bottom: 1.2rem;
+  line-height: 1.8;
+}
+
+.article-body li {
+  margin-bottom: 0.6rem;
+}
+
+.article-image-main {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  margin: 1.5rem 0;
+  border-radius: 8px;
+  display: block;
+  box-shadow: var(--shadow);
+}
+
+.highlight-box {
+  background-color: #fef3c7;
+  border-left: 4px solid var(--accent-color);
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+.highlight-box strong {
+  color: var(--primary-color);
+}
+
+.statistics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.stat-item {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* ===== BREADCRUMB ===== */
+.breadcrumb {
+  padding: 1rem 0;
+  color: var(--text-light);
+  font-size: 0.9rem;
+}
+
+.breadcrumb a {
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.breadcrumb a:hover {
+  color: var(--accent-color);
+}
+
+.breadcrumb span {
+  margin: 0 0.5rem;
+}
+
 /* ===== FOOTER ===== */
 footer {
   background: var(--dark-bg);
@@ -400,6 +543,79 @@ footer {
   margin: 0.5rem 0;
 }
 
+/* ===== PAGINATION ===== */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 2rem 0;
+  flex-wrap: wrap;
+}
+
+.pagination a,
+.pagination span {
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  text-decoration: none;
+  color: var(--primary-color);
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.pagination a:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.pagination .active {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.sidebar h3 {
+  color: var(--primary-color);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--accent-color);
+  padding-bottom: 0.8rem;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.sidebar li:last-child {
+  border-bottom: none;
+}
+
+.sidebar a {
+  color: var(--text-dark);
+  text-decoration: none;
+  transition: var(--transition);
+  display: block;
+  padding: 0.3rem 0;
+}
+
+.sidebar a:hover {
+  color: var(--primary-color);
+  padding-left: 0.5rem;
+}
+
 /* ===== RESPONSIVO ===== */
 @media (max-width: 768px) {
   html {
@@ -441,6 +657,14 @@ footer {
   .articles-grid {
     grid-template-columns: 1fr;
     gap: 1.5rem;
+  }
+
+  .article-title {
+    font-size: 1.8rem;
+  }
+
+  .article-body {
+    font-size: 1rem;
   }
 
   .category-filter {
@@ -566,6 +790,19 @@ footer {
 
 .fade-in {
   animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.pulse {
+  animation: pulse 2s infinite;
 }
 
 /* ===== PRINT STYLES ===== */
