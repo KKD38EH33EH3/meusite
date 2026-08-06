@@ -7,9 +7,9 @@
     <meta name="keywords" content="tecnologia, IA, inteligência artificial, cibersegurança, segurança da informação, gadgets, inovação, ciência, software, hardware, machine learning">
     <meta name="author" content="TechVision News">
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="TechVision News - Notícias de Tecnologia e IA">
-    <meta property="og:description" content="Acompanhe as últimas notícias, tendências e análises sobre tecnologia, inteligência artificial, cibersegurança e inovação.">
-    <meta property="og:type" content="website">
+    <meta name="og:title" content="TechVision News - Notícias de Tecnologia e IA">
+    <meta name="og:description" content="Acompanhe as últimas notícias, tendências e análises sobre tecnologia, inteligência artificial, cibersegurança e inovação.">
+    <meta name="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
     <title>TechVision News - Notícias de Tecnologia, IA e Inovação</title>
     <link rel="canonical" href="https://techvisionnews.com/">
@@ -26,11 +26,11 @@
             </a>
             <nav>
                 <a href="index.html" class="active">Home</a>
-                <a href="#categoria-ia">IA</a>
-                <a href="#categoria-seguranca">Segurança</a>
-                <a href="#categoria-gadgets">Gadgets</a>
-                <a href="#categoria-ciencia">Ciência</a>
-                <a href="#categoria-inovacao">Inovação</a>
+                <a href="index.html#categoria-ia">IA</a>
+                <a href="index.html#categoria-seguranca">Segurança</a>
+                <a href="index.html#categoria-gadgets">Gadgets</a>
+                <a href="index.html#categoria-ciencia">Ciência</a>
+                <a href="index.html#categoria-inovacao">Inovação</a>
             </nav>
             <div class="search-box">
                 <input type="text" id="searchInput" placeholder="Buscar artigos..." oninput="filterArticles()">
@@ -77,18 +77,18 @@
         <div class="sidebar">
             <h3>📰 Artigos Populares</h3>
             <ul>
-                <li><a href="#">IA Transformando Empresas em 2025</a></li>
-                <li><a href="#">Ransomware: A Ameaça de 2025</a></li>
-                <li><a href="#">Computadores Quânticos: O Futuro</a></li>
-                <li><a href="#">5G Revoluciona Conectividade</a></li>
-                <li><a href="#">Blockchain na Segurança Digital</a></li>
+                <li><a href="artigos/ia-transformando-2025.html">IA Transformando Empresas em 2025</a></li>
+                <li><a href="artigos/ciberseguranca-ransomware.html">Ransomware: A Ameaça de 2025</a></li>
+                <li><a href="artigos/quantum-computing-futuro.html">Computadores Quânticos: O Futuro</a></li>
+                <li><a href="artigos/5g-revolucao-conectividade.html">5G Revoluciona Conectividade</a></li>
+                <li><a href="artigos/blockchain-cripto-seguranca.html">Blockchain na Segurança Digital</a></li>
             </ul>
         </div>
     </aside>
 
     <!-- ESPAÇO PARA ANÚNCIOS -->
     <div class="ad-container" style="margin: 3rem 0;">
-        <!-- CÓDIGO DO ANÚNCIO AQUI -->
+        <!-- PopAds, PropellerAds ou Adsterra irá aqui -->
         [ESPAÇO PUBLICITÁRIO PREMIUM]
     </div>
 
@@ -104,11 +104,11 @@
             </div>
             <div class="footer-section">
                 <h3>Categorias</h3>
-                <a href="#">IA & Machine Learning</a>
-                <a href="#">Cibersegurança</a>
-                <a href="#">Gadgets</a>
-                <a href="#">Ciência</a>
-                <a href="#">Inovação</a>
+                <a href="index.html#categoria-ia">IA & Machine Learning</a>
+                <a href="index.html#categoria-seguranca">Cibersegurança</a>
+                <a href="index.html#categoria-gadgets">Gadgets</a>
+                <a href="index.html#categoria-ciencia">Ciência</a>
+                <a href="index.html#categoria-inovacao">Inovação</a>
             </div>
             <div class="footer-section">
                 <h3>Recursos</h3>
@@ -119,10 +119,10 @@
             </div>
             <div class="footer-section">
                 <h3>Siga-nos</h3>
-                <a href="#">Twitter</a>
-                <a href="#">Facebook</a>
-                <a href="#">LinkedIn</a>
-                <a href="#">Instagram</a>
+                <a href="https://twitter.com">Twitter</a>
+                <a href="https://facebook.com">Facebook</a>
+                <a href="https://linkedin.com">LinkedIn</a>
+                <a href="https://instagram.com">Instagram</a>
             </div>
         </div>
         <div class="footer-bottom">
@@ -132,18 +132,15 @@
     </footer>
 
     <script>
-        // ===================================
-        // DADOS DOS ARTIGOS (100+ artigos)
-        // ===================================
+        // DADOS DOS ARTIGOS
         const artigos = [
-            // 15 artigos manuais (exemplo)
             {
                 id: 1,
                 titulo: "10 Tendências de IA Que Dominarão 2025",
                 categoria: "ia",
                 excerpt: "Conheça as principais tendências de Inteligência Artificial que vão revolucionar o mercado em 2025.",
                 data: "15 de Janeiro de 2025",
-                url: "#",
+                url: "artigos/ia-tendencias-2025.html",
                 emoji: "🤖"
             },
             {
@@ -152,7 +149,7 @@
                 categoria: "seguranca",
                 excerpt: "Entenda como os ataques de ransomware evoluíram e como se proteger.",
                 data: "14 de Janeiro de 2025",
-                url: "#",
+                url: "artigos/ciberseguranca-ransomware.html",
                 emoji: "🔒"
             },
             {
@@ -161,7 +158,7 @@
                 categoria: "gadgets",
                 excerpt: "Análise completa dos novos recursos de câmera e desempenho do iPhone 17 Pro.",
                 data: "13 de Janeiro de 2025",
-                url: "#",
+                url: "artigos/gadgets-iphone17.html",
                 emoji: "📱"
             },
             {
@@ -170,16 +167,16 @@
                 categoria: "ciencia",
                 excerpt: "Cientistas encontram novo exoplaneta na zona habitável de sua estrela.",
                 data: "12 de Janeiro de 2025",
-                url: "#",
+                url: "artigos/ciencia-exoplaneta.html",
                 emoji: "🌍"
             },
             {
                 id: 5,
                 titulo: "Inovações em Energia Solar que Podem Mudar o Mundo",
                 categoria: "inovacao",
-                excerpt: "Novas tecnologias solares promissoras para o futuro da energia renovável.",
+                excerpt: "Novas tecnologias solares promessoras para o futuro da energia renovável.",
                 data: "11 de Janeiro de 2025",
-                url: "#",
+                url: "artigos/inovacao-energia-solar.html",
                 emoji: "☀️"
             },
             {
@@ -188,7 +185,7 @@
                 categoria: "ia",
                 excerpt: "O que esperar da próxima versão do modelo de linguagem mais avançado do mundo.",
                 data: "10 de Janeiro de 2025",
-                url: "#",
+                url: "artigos/ia-gpt5.html",
                 emoji: "🧠"
             },
             {
@@ -197,7 +194,7 @@
                 categoria: "seguranca",
                 excerpt: "Análise profunda sobre as vulnerabilidades mais perigosas e estratégias de defesa.",
                 data: "9 de Janeiro de 2025",
-                url: "#",
+                url: "artigos/seguranca-zero-day.html",
                 emoji: "🛡️"
             },
             {
@@ -206,7 +203,7 @@
                 categoria: "gadgets",
                 excerpt: "Conhece os rumores mais confiáveis sobre o próximo flagship da Samsung.",
                 data: "8 de Janeiro de 2025",
-                url: "#",
+                url: "artigos/gadgets-samsung-s26.html",
                 emoji: "📲"
             },
             {
@@ -215,25 +212,26 @@
                 categoria: "ciencia",
                 excerpt: "Avanços revolucionários em fusão nuclear trazem esperança para energia limpa.",
                 data: "7 de Janeiro de 2025",
-                url: "#",
+                url: "artigos/ciencia-fusao-nuclear.html",
                 emoji: "⚛️"
             },
             {
                 id: 10,
-                titulo: "Robótica Avançada: Máquinas que Aprendem e Evoluem",
+                titulo: "Robotica Avançada: Máquinas que Aprendem e Evoluem",
                 categoria: "inovacao",
                 excerpt: "Como os robôs inteligentes estão transformando indústrias em todo o mundo.",
                 data: "6 de Janeiro de 2025",
-                url: "#",
+                url: "artigos/inovacao-robotica.html",
                 emoji: "🦾"
             },
+            // Mais 90 artigos serão adicionados dinamicamente
             {
                 id: 11,
                 titulo: "ChatGPT Ultrapassa 200 Milhões de Usuários",
                 categoria: "ia",
                 excerpt: "A plataforma de IA mais popular do mundo atinge novos recordes de adoção.",
                 data: "5 de Janeiro de 2025",
-                url: "#",
+                url: "artigos/ia-chatgpt-usuarios.html",
                 emoji: "💬"
             },
             {
@@ -242,7 +240,7 @@
                 categoria: "seguranca",
                 excerpt: "Estatísticas alarmantes sobre a evolução dos ataques de phishing.",
                 data: "4 de Janeiro de 2025",
-                url: "#",
+                url: "artigos/seguranca-phishing.html",
                 emoji: "🎣"
             },
             {
@@ -251,7 +249,7 @@
                 categoria: "gadgets",
                 excerpt: "O novo headset de realidade virtual oferece experiência imersiva sem precedentes.",
                 data: "3 de Janeiro de 2025",
-                url: "#",
+                url: "artigos/gadgets-meta-quest.html",
                 emoji: "🥽"
             },
             {
@@ -260,7 +258,7 @@
                 categoria: "ciencia",
                 excerpt: "A IA ajuda cientistas a descobrir um material revolucionário com propriedades incríveis.",
                 data: "2 de Janeiro de 2025",
-                url: "#",
+                url: "artigos/ciencia-material-diamante.html",
                 emoji: "💎"
             },
             {
@@ -269,14 +267,12 @@
                 categoria: "inovacao",
                 excerpt: "Tecnologia revolucionária permite fabricação de peças complexas em metal.",
                 data: "1 de Janeiro de 2025",
-                url: "#",
+                url: "artigos/inovacao-impressoras-3d.html",
                 emoji: "🖨️"
             }
         ];
 
-        // ===================================
-        // GERAR MAIS 85 ARTIGOS DINAMICAMENTE
-        // ===================================
+        // GERAR MAIS ARTIGOS DINAMICAMENTE PARA CHEGAR A 100+
         function gerarMaisArtigos() {
             const categorias = ['ia', 'seguranca', 'gadgets', 'ciencia', 'inovacao'];
             const titulosTemplates = {
@@ -333,7 +329,7 @@
                     "Fintech: Transformando Serviços Financeiros",
                     "Mobilidade Urbana: Carros Autônomos Chegam",
                     "Cidades Inteligentes: Urbanismo do Futuro",
-                    "Tecnologia Wearable: Computadores Vestíveis",
+                    "Tecnologia Wearable: Computadores Vestiveis",
                     "Internet das Coisas: Tudo Conectado",
                     "Educação Digital: Aprendizado Transformado",
                     "Telemedicina: Saúde Remota e Acessível",
@@ -343,8 +339,6 @@
             };
 
             let id = artigos.length + 1;
-            const emojis = ['🤖', '🔒', '📱', '🌍', '☀️', '🧠', '🛡️', '💻', '🚀', '⚡'];
-
             for (let cat of categorias) {
                 for (let titulo of titulosTemplates[cat]) {
                     if (id <= 100) {
@@ -352,10 +346,10 @@
                             id: id,
                             titulo: titulo,
                             categoria: cat,
-                            excerpt: titulo + " – Descubra os detalhes e impactos dessa tecnologia no mundo atual.",
+                            excerpt: titulo.substring(0, 50) + "...",
                             data: `${Math.floor(Math.random() * 28) + 1} de Janeiro de 2025`,
-                            url: "#",
-                            emoji: emojis[Math.floor(Math.random() * emojis.length)]
+                            url: `artigos/artigo-${id}.html`,
+                            emoji: ['🤖', '🔒', '📱', '🌍', '☀️', '🧠', '🛡️', '💻', '🚀', '⚡'][Math.floor(Math.random() * 10)]
                         });
                         id++;
                     }
@@ -365,34 +359,31 @@
 
         gerarMaisArtigos();
 
-        // ===================================
-        // RENDERIZAR ARTIGOS
-        // ===================================
         let filtroAtivo = 'todas';
 
         function renderArticles() {
             const container = document.getElementById('artigos');
             container.innerHTML = '';
 
-            const artigosFiltrados = filtroAtivo === 'todas' ? 
+            const artiflosFiltrados = filtroAtivo === 'todas' ? 
                 artigos : 
                 artigos.filter(a => a.categoria === filtroAtivo);
 
-            const categoriaLabel = {
-                ia: 'IA',
-                seguranca: 'Segurança',
-                gadgets: 'Gadgets',
-                ciencia: 'Ciência',
-                inovacao: 'Inovação'
-            };
-
-            artigosFiltrados.forEach(artigo => {
+            artiflosFiltrados.forEach(artigo => {
                 const card = document.createElement('a');
                 card.href = artigo.url;
                 card.className = 'article-card fade-in';
                 card.style.textDecoration = 'none';
                 card.style.color = 'inherit';
                 
+                const categoriaLabel = {
+                    ia: 'IA',
+                    seguranca: 'Segurança',
+                    gadgets: 'Gadgets',
+                    ciencia: 'Ciência',
+                    inovacao: 'Inovação'
+                };
+
                 card.innerHTML = `
                     <div class="article-image ${artigo.categoria}">
                         ${artigo.emoji}
@@ -443,12 +434,6 @@
 
         // Renderizar artigos na carga
         renderArticles();
-
-        // ===================================
-        // PAGINAÇÃO (simples)
-        // ===================================
-        // (Você pode expandir depois)
-        console.log('TechVision News carregado com ' + artigos.length + ' artigos.');
     </script>
 </body>
 </html>
